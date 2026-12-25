@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found | The Carvallo Family</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'carvallo-navy': '#0f172a',
+                        'carvallo-gold': '#c5a059',
+                        'carvallo-cream': '#f9f7f2',
+                    },
+                    fontFamily: {
+                        'heading': ['Cinzel', 'serif'],
+                        'body': ['Lato', 'sans-serif'],
+                        'script': ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Microsoft Clarity Tracking -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "ub9cld8ezo");
+    </script>
+
+</head>
+<body class="bg-carvallo-cream text-gray-800 font-body flex flex-col min-h-screen antialiased">
+
+    <!-- Sleek Minimal Navbar -->
+    <nav class="bg-carvallo-navy/95 backdrop-blur-sm text-white fixed w-full z-50 transition-all duration-300 border-b border-white/10" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between h-24">
+                <div class="flex items-center">
+                    <a href="index.html" class="font-heading text-2xl tracking-[0.2em] text-carvallo-gold">CARVALLO</a>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="index.html#heritage" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Heritage</a>
+                    <a href="index.html#family" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">The Family</a>
+                    <a href="moments.html" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Moments</a>
+                    <a href="frontier-story.html" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Wisdom</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMenu()" class="text-carvallo-gold hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-carvallo-navy border-t border-white/10">
+            <a href="index.html#heritage" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Heritage</a>
+            <a href="index.html#family" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">The Family</a>
+            <a href="moments.html" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Moments</a>
+            <a href="frontier-story.html" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Wisdom</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex items-center justify-center px-4 py-20 relative overflow-hidden mt-24">
+        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-5 pointer-events-none">
+            <i class="fas fa-compass text-[20rem] text-carvallo-navy"></i>
+        </div>
+
+        <div class="max-w-2xl mx-auto text-center relative z-10">
+            <h1 class="text-8xl md:text-9xl font-heading font-bold text-carvallo-navy mb-4">404</h1>
+            
+            <div class="h-1 w-24 bg-carvallo-gold mx-auto mb-8"></div>
+            
+            <h2 class="text-2xl md:text-3xl font-heading text-carvallo-gold mb-6 uppercase tracking-widest">
+                I still haven't found what you're looking for.
+            </h2>
+            
+            <p class="text-lg text-gray-600 mb-8 font-script italic">
+                "I have climbed highest mountains, I have run through the fields, but I still haven't found what you're looking for..."
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="index.html" class="inline-block bg-carvallo-navy text-white font-bold py-4 px-8 rounded-sm hover:bg-carvallo-gold hover:text-carvallo-navy transition-all duration-300 uppercase tracking-widest text-sm shadow-lg">
+                    Return Home
+                </a>
+                <a href="mailto:contact@carvallo.com.au" class="inline-block border border-carvallo-navy text-carvallo-navy font-bold py-4 px-8 rounded-sm hover:bg-carvallo-navy hover:text-white transition-all duration-300 uppercase tracking-widest text-sm">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-carvallo-navy text-white py-12 border-t-4 border-carvallo-gold mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col items-center text-center">
+            <h3 class="text-2xl font-heading text-carvallo-gold mb-4">The Carvallo Family</h3>
+            <div class="text-xs text-gray-500 uppercase tracking-widest">
+                &copy; 2026 Carvallo Family. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+    </script>
+</body>
+</html>

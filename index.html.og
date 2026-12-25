@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Carvallo Family | Heritage & Home</title>
+    
+    <meta name="description" content="The official homepage of the Carvallo Family. Explore our heritage, meet the family, and access family projects.">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'carvallo-navy': '#0f172a',
+                        'carvallo-gold': '#c5a059',
+                        'carvallo-cream': '#f9f7f2',
+                    },
+                    fontFamily: {
+                        'heading': ['Cinzel', 'serif'],
+                        'body': ['Lato', 'sans-serif'],
+                        'script': ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #c5a059; }
+        ::-webkit-scrollbar-thumb:hover { background: #b08d4b; }
+        
+        .editorial-border {
+            border-left: 1px solid rgba(197, 160, 89, 0.3);
+        }
+    </style>
+
+    <!-- Microsoft Clarity Tracking -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "ub9cld8ezo");
+    </script>
+
+</head>
+
+<body class="bg-carvallo-cream text-gray-800 font-body antialiased">
+
+    <!-- Sleek Minimal Navbar -->
+    <nav class="bg-carvallo-navy/95 backdrop-blur-sm text-white fixed w-full z-50 transition-all duration-300 border-b border-white/10" id="navbar">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between h-24">
+                <div class="flex items-center">
+                    <span class="font-heading text-2xl tracking-[0.2em] text-carvallo-gold">CARVALLO</span>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#heritage" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Heritage</a>
+                    <a href="#family" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">The Family</a>
+                    <a href="moments.html" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Moments</a>
+                    <a href="frontier-story.html" class="text-white hover:text-carvallo-gold transition-colors uppercase text-xs tracking-[0.15em]">Wisdom</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMenu()" class="text-carvallo-gold hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-carvallo-navy border-t border-white/10">
+            <a href="#heritage" onclick="toggleMenu()" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Heritage</a>
+            <a href="#family" onclick="toggleMenu()" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">The Family</a>
+            <a href="moments.html" onclick="toggleMenu()" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Moments</a>
+            <a href="frontier-story.html" onclick="toggleMenu()" class="block px-6 py-4 text-sm tracking-widest uppercase text-gray-300 hover:text-carvallo-gold">Wisdom</a>
+        </div>
+    </nav>
+
+    <!-- 1. Our Heritage (Editorial Layout) -->
+    <section id="heritage" class="pt-40 pb-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+                
+                <!-- Title & Coat of Arms Column -->
+                <div class="lg:col-span-4 flex flex-col items-start">
+                    <p class="text-carvallo-gold tracking-[0.2em] uppercase text-sm font-heading mb-4">Chapter I</p>
+                    <h2 class="text-4xl md:text-5xl font-heading text-carvallo-navy mb-8">Our Heritage</h2>
+                    <img src="Carvallo_COA.png" alt="Carvallo Coat of Arms" class="w-48 h-auto object-contain drop-shadow-xl mb-8">
+                    <blockquote class="text-gray-500 font-script text-xl italic border-l-2 border-carvallo-gold pl-6">
+                        "From Ancient Galicia to Biscay, and across the oceans to the shores of Australia."
+                    </blockquote>
+                </div>
+
+                <!-- Content Column -->
+                <div class="lg:col-span-8 lg:editorial-border lg:pl-16 space-y-8 text-gray-600 font-light leading-relaxed text-lg">
+                    <p>
+                        <strong class="text-carvallo-navy font-normal">The Enduring Root of Carvallo</strong><br>
+                        The proud surname Carvallo traces its roots back to the ancient heart of northwestern Spain, originating as a key variant of the Galician and Portuguese name Carballo. At its core, the name holds a beautiful, natural meaning: it is derived from the word for oak tree, signifying "the place where the oaks come from." This powerful emblem suggests the earliest ancestors were intrinsically linked to the land.
+                    </p>
+                    <p>
+                        <strong class="text-carvallo-navy font-normal">A Legacy Planted and Spread</strong><br>
+                        While the original tree stood firm in Spain, the Carvallo lineage proved to be a family of explorers and pioneers, whose branches spread dramatically across the globe, especially during the 19th century. Following the expansion of Spanish colonialism, members of the Carvallo family sailed for the New World, establishing deep roots in countries such as Chile, Argentina, Mexico, the United States, and Venezuela.
+                    </p>
+                    <p>
+                        <strong class="text-carvallo-navy font-normal">A New Chapter Down Under</strong><br>
+                        The modern history of the Carvallo name includes a notable journey to the shores of Australia. In 1979, one branch of the family undertook a significant migration, travelling from the Chilean port city of Valparaíso to the Antipodes. They successfully established a new home and lineage in the Western Suburbs of Sydney.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. The Family (Interactive Split Layout) -->
+    <section id="family" class="bg-carvallo-navy relative">
+        <div class="flex flex-col lg:flex-row min-h-screen">
+            
+            <!-- Left Side: Sticky Image -->
+            <div class="w-full lg:w-1/2 relative h-[60vh] lg:h-screen lg:sticky lg:top-0 border-r border-white/10">
+                <img src="carvallo_family.jpg" alt="Carvallo Family Portrait" class="w-full h-full object-cover lg:object-cover object-center">
+                <!-- Subtle gradient overlays for smooth blending -->
+                <div class="absolute inset-0 bg-gradient-to-t from-carvallo-navy via-transparent to-transparent lg:hidden"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-transparent via-black/10 to-carvallo-navy/90 hidden lg:block pointer-events-none"></div>
+            </div>
+
+            <!-- Right Side: Scrollable Editorial Content -->
+            <div class="w-full lg:w-1/2 px-8 py-16 lg:px-20 lg:py-24 bg-carvallo-navy z-10">
+                <div class="max-w-xl mx-auto lg:mx-0">
+                    
+                    <div class="mb-12">
+                        <p class="text-carvallo-gold tracking-[0.2em] uppercase text-sm font-heading mb-2">Chapter II</p>
+                        <h2 class="text-4xl font-heading text-white">The Family</h2>
+                    </div>
+
+                    <!-- Tightened spacing between family members -->
+                    <div class="space-y-8">
+                        <!-- Rod -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="text-xl font-heading text-white">Rod</h4>
+                                <div class="flex gap-4">
+                                    <a href="https://www.linkedin.com/in/rodcarvallo/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#0077B5] transition-colors duration-300">
+                                        <i class="fab fa-linkedin-in text-sm"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/rodcarvallo/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#E1306C] transition-colors duration-300">
+                                        <i class="fab fa-instagram text-sm"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Dad, Owner/Builder, fixer of stuff, soccer player, chess player, motorbike rider, snowboarder, pizza maker and the I.T. guy.</p>
+                        </div>
+
+                        <!-- Kirsty -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="text-xl font-heading text-white">Kirsty</h4>
+                                <div class="flex gap-4">
+                                    <a href="https://www.linkedin.com/in/kirsty-cross-507a5455/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#0077B5] transition-colors duration-300">
+                                        <i class="fab fa-linkedin-in text-sm"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/kirstymichellecross/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#E1306C] transition-colors duration-300">
+                                        <i class="fab fa-instagram text-sm"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Mum of Darcy and Ella. The glue that holds everything together. Master multitasker and source of endless love. Karaoke and dancing queen.</p>
+                        </div>
+                        
+                        <!-- Lara -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <h4 class="text-xl font-heading text-white mb-2">Lara</h4>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Eldest daughter. P's, water polo, swimming. Paving the way.</p>
+                        </div>
+
+                        <!-- Lincoln -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="text-xl font-heading text-white">Lincoln</h4>
+                                <a href="https://lincoln.carvallo.com.au" target="_blank" rel="noopener noreferrer" class="text-carvallo-gold text-[10px] tracking-widest uppercase hover:text-white transition-colors">
+                                    View Website <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Surfer, PS5, footy, skateboard and ebikes.</p>
+                        </div>
+
+                        <!-- Riley -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <div class="flex justify-between items-center mb-2">
+                                <h4 class="text-xl font-heading text-white">Riley</h4>
+                                <a href="https://riley.carvallo.com.au" target="_blank" rel="noopener noreferrer" class="text-carvallo-gold text-[10px] tracking-widest uppercase hover:text-white transition-colors">
+                                    View Website <i class="fas fa-arrow-right ml-1"></i>
+                                </a>
+                            </div>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Creative spark. Music, dance, Lego and soccer.</p>
+                        </div>
+
+                        <!-- Darcy -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <h4 class="text-xl font-heading text-white mb-2">Darcy</h4>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">Toddler chaos. Pure joy. Scooters, cars and swimming. Roar!</p>
+                        </div>
+
+                        <!-- Ella -->
+                        <div class="group relative pl-6 border-l border-white/10 hover:border-carvallo-gold transition-colors duration-500">
+                            <div class="absolute left-[-4px] top-2 w-2 h-2 rounded-full bg-carvallo-navy border border-carvallo-gold opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                            <h4 class="text-xl font-heading text-white mb-2">Ella</h4>
+                            <p class="text-gray-400 font-light text-sm leading-relaxed">The baby. The princess. Walker, milk and Duplo. Hey Yah!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Frontier Story CTA -->
+    <section id="wisdom" class="py-32 bg-white relative overflow-hidden">
+        <!-- Abstract background pattern element -->
+        <div class="absolute -right-20 -top-20 w-96 h-96 border border-carvallo-navy/5 rounded-full"></div>
+        <div class="absolute -left-20 -bottom-20 w-80 h-80 border border-carvallo-navy/5 rounded-full"></div>
+
+        <div class="max-w-4xl mx-auto px-6 lg:px-12 text-center relative z-10">
+            <p class="text-carvallo-gold tracking-[0.2em] uppercase text-sm font-heading mb-4">Chapter III</p>
+            <i class="fas fa-quote-right text-4xl text-carvallo-gold/30 mb-8 mt-4"></i>
+            <h2 class="text-4xl md:text-5xl font-heading text-carvallo-navy mb-8 tracking-wide">The Old Man<br>of the Frontier</h2>
+            <p class="text-xl text-gray-500 font-script italic leading-relaxed mb-12">
+                "Good fortune and misfortune are constantly intertwined, creating one another in ways we cannot foresee."
+            </p>
+            <p class="text-gray-600 font-light max-w-2xl mx-auto mb-12">
+                A classic tale passed down through generations, reminding us of the delicate balance of luck and fate. Explore this piece of wisdom preserved in our family archives.
+            </p>
+            
+            <a href="frontier-story.html" class="inline-block bg-carvallo-navy text-white font-body py-4 px-10 hover:bg-carvallo-gold transition-all duration-300 uppercase tracking-[0.2em] text-sm shadow-xl">
+                Read the Story
+            </a>
+        </div>
+    </section>
+
+    <!-- Minimal Agency Footer -->
+    <footer class="bg-[#0a101d] text-gray-500 py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center">
+            <div class="text-carvallo-gold font-heading text-xl tracking-[0.2em] mb-4 md:mb-0">
+                CARVALLO — Est 1908
+            </div>
+            <div class="text-xs uppercase tracking-[0.2em]">
+                &copy; 2026 Carvallo Family. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        }
+    </script>
+</body>
+</html>
